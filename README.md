@@ -156,6 +156,13 @@ Without a key the endpoint answers `401` with a JSON-RPC error that says `Missin
 - REST API (the same jobs without MCP): see [animatecaptions.com/developers](https://animatecaptions.com/developers)
 - Web editor: [animatecaptions.com](https://animatecaptions.com)
 
+
+## Glama
+
+The hosted server is listed as a [Glama MCP connector](https://glama.ai/mcp/connectors/com.animatecaptions/mcp). You can browse its tools and try it in the [MCP Inspector](https://glama.ai/mcp/inspector) from that page.
+
+[![AnimateCaptions MCP connector](https://glama.ai/mcp/connectors/com.animatecaptions/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.animatecaptions/mcp)
+
 ## License
 
 The files in this repository are released under the [MIT License](LICENSE). Use of the hosted AnimateCaptions service is subject to its [terms](https://animatecaptions.com/terms).

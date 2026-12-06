@@ -1,0 +1,32 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.garrywilliamss/animatecaptions",
+  "title": "AnimateCaptions",
+  "description": "Add animated word-by-word captions to videos (TikTok, Reels, Shorts style) and get the captioned MP4.",
+  "version": "0.1.0",
+  "websiteUrl": "https://animatecaptions.com/developers",
+  "repository": {
+    "url": "https://github.com/garrywilliamss/animatecaptions-mcp-server",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://animatecaptions.com/logo.png",
+      "mimeType": "image/png"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://animatecaptions.com/api/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Your AnimateCaptions API key as a bearer token, e.g. \"Bearer ac_live_...\". Create a free key at https://animatecaptions.com/developers",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

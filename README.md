@@ -14,9 +14,9 @@ There is nothing to install or run. The server is hosted by AnimateCaptions.
 | **Transport** | Streamable HTTP (stateless, plain JSON responses). Send requests with `POST`. |
 | **Auth** | Your API key as a bearer token: `Authorization: Bearer ac_live_...` (an `X-API-Key` header also works) |
 | **Docs** | <https://animatecaptions.com/developers> |
-| **Registry name** | `io.github.garrywilliamss/animatecaptions` |
+| **Official MCP Registry** | [`com.animatecaptions/mcp`](https://registry.modelcontextprotocol.io/v0/servers?search=com.animatecaptions/mcp) |
 
-This repository only holds the documentation and the registry metadata (`server.json`). The service itself is closed source.
+This repository holds documentation for the hosted server. The official, domain-verified registry entry is [`com.animatecaptions/mcp`](https://registry.modelcontextprotocol.io/v0/servers?search=com.animatecaptions/mcp). The service itself is closed source.
 
 ## Get an API key
 
